@@ -49,3 +49,5 @@ ____
 </p>
 
 **Projetos independentes** · [Amostra de revisão de um catálogo de e-commerce (PDF)](amostra-catalogo.pdf)
+
+**MiniBox** · App Android com jogos rápidos e ferramentas offline, feito com React Native e Expo. [Disponível na Google Play](https://play.google.com/store/apps/details?id=com.jonastolentino.minibox).
