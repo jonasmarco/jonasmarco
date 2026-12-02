@@ -47,3 +47,5 @@ ____
     <img src="https://github-readme-stats.vercel.app/api?username=jonasmarco&&show_icons=true&theme=chartreuse-dark"/>
   </a>
 </p>
+
+**Projetos independentes** · [Amostra de revisão de um catálogo de e-commerce (PDF)](amostra-catalogo.pdf)
